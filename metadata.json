@@ -1,0 +1,6 @@
+{
+  "name": "Rooted Ground Therapy",
+  "description": "Hyper-realistic online psychotherapy practice specializing in individual, marriage, and group counseling with dynamic interactive tree root scroll mechanics and integrated calendar booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
